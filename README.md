@@ -1,6 +1,6 @@
 # 🤖 AI-Powered DevOps Log Analyzer
 
-[![Build Status](https://img.shields.io/badge/build-passing-brightgreen)](https://github.com/yourusername/ai-devops-project)
+[![Build Status](https://img.shields.io/badge/build-passing-brightgreen)](https://github.com/tanikush/ai-devops-project)
 [![Python](https://img.shields.io/badge/python-3.11+-blue)](https://python.org)
 [![Docker](https://img.shields.io/badge/docker-ready-blue)](https://docker.com)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
@@ -54,7 +54,7 @@ Built an end-to-end AI-powered DevOps pipeline that:
 
 ### 1. Clone & Setup
 ```bash
-git clone https://github.com/yourusername/ai-devops-project.git
+git clone https://github.com/tanikush/ai-devops-project.git
 cd ai-devops-project
 pip install -r requirements.txt
 ```
@@ -167,10 +167,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 Author
 
-**Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
-- Email: your.email@example.com
+**Tanisha Kushwah**
+- GitHub: [@tanikush](https://github.com/tanikush)
+- LinkedIn: [Tanisha Kushwah](https://linkedin.com/in/tanishakushwah)
+- Email: tanishakushwah@example.com
 
 ## 🙏 Acknowledgments
 
