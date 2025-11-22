@@ -30,9 +30,6 @@ Built an end-to-end AI-powered DevOps pipeline that:
 ![Analysis Results](screenshots/analysis-results.png)
 *Detailed AI insights including sentiment analysis and log classification*
 
-### Monitoring Dashboard
-![Monitoring](screenshots/monitoring-dashboard.png)
-*Prometheus + Grafana monitoring setup*
 
 ## 🛠️ Technology Stack
 
@@ -170,7 +167,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 **Tanisha Kushwah**
 - GitHub: [@tanikush](https://github.com/tanikush)
 - LinkedIn: [Tanisha Kushwah](https://linkedin.com/in/tanishakushwah)
-- Email: tanishakushwah@example.com
+- Email: tanisha206guttu@gmail.com
 
 ## 🙏 Acknowledgments
 
